@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_1231412.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>x_snc_1231412.user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-11 00:37:03</sys_created_on>
+        <sys_id>712ed503830532107f4421c71fda1e8c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_1231412.user</sys_name>
+        <sys_package display_value="Company Hosted Events" source="x_snc_1231412">bb0edd43830532107f4421c71fda1e64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Company Hosted Events">bb0edd43830532107f4421c71fda1e64</sys_scope>
+        <sys_update_name>sys_user_role_712ed503830532107f4421c71fda1e8c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-11 00:37:03</sys_updated_on>
+    </sys_user_role>
+</record_update>
